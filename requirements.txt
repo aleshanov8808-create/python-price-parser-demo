@@ -1,0 +1,6 @@
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5.0
+openpyxl>=3.1
+# только для выгрузки в Google Таблицу:
+gspread>=6.0
